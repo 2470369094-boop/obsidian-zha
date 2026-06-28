@@ -1,0 +1,9 @@
+{
+  "id": "zha",  “id”: “zha”,
+  "name": "黑曜石-赵",
+  "version": "0.0.1",
+  "minAppVersion": "1.4.0",
+  "description": "自定义笔记管理插件",
+  "author": "2470369094-boop",
+  "isDesktopOnly": true
+}
